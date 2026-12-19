@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">JONTI AI</string>
+    <string name="brand_tagline">AI Photo Studio</string>
+    <string name="welcome_badge">NO SIGN-UP NEEDED</string>
+    <string name="welcome_headline">Edit Photos Just\nBy Chatting</string>
+    <string name="welcome_subtitle">Upload from your gallery, pick a studio tool or type what you want, and preview every edit inside a sleek dark chat.</string>
+    <string name="welcome_cta">Start Editing</string>
+    <string name="welcome_pick_photo">Open Gallery</string>
+    <string name="welcome_privacy_note">Works directly on your phone. No phone number registration.</string>
+
+    <string name="firebase_notice_short">Cloud AI editing requires Firebase. Showing sample responses.</string>
+    <string name="firebase_notice_badge">Sample Response · Firebase Required</string>
+    <string name="firebase_notice_detail">To run live Gemini cloud image editing (UHD upscale, background removal, restoration, face retouch), enable Firebase AI Logic for this app.</string>
+
+    <string name="chat_status_placeholder">Sample mode · Firebase needed for AI</string>
+    <string name="chat_input_hint">Ask JONTI AI to edit your photo…</string>
+    <string name="chat_input_hint_with_photo">Describe your edit (e.g. blur background)…</string>
+    <string name="chat_attached_label">Ready to edit</string>
+    <string name="chat_remove_attachment">Remove attached photo</string>
+    <string name="chat_new_session">New Chat</string>
+    <string name="chat_history_title">Saved Chats</string>
+    <string name="chat_history_empty_title">No saved chats yet</string>
+    <string name="chat_history_empty_body">Start a new chat and upload a photo to keep your edit threads organized on this device.</string>
+    <string name="chat_empty_title">What should we create?</string>
+    <string name="chat_empty_body">Tap the photo button below or pick one of the studio tools to begin.</string>
+    <string name="chat_upload_cta">Upload Photo</string>
+    <string name="chat_tools_title">AI Editing Tools</string>
+    <string name="chat_tools_subtitle">Select a tool to queue your edit prompt</string>
+    <string name="chat_download_btn">Save Photo</string>
+    <string name="chat_share_btn">Share</string>
+    <string name="chat_inspect_btn">Compare</string>
+    <string name="chat_use_again_btn">Edit Again</string>
+    <string name="chat_copy_plan_btn">Copy</string>
+    <string name="chat_saved_success">Photo saved to Pictures/JONTI AI</string>
+    <string name="chat_saved_error">Could not save photo to gallery</string>
+    <string name="chat_share_error">Could not share this photo</string>
+    <string name="chat_copied_plan">Response copied</string>
+    <string name="chat_clear_chat">Delete Chat</string>
+    <string name="chat_prompt_needs_photo">Attach a photo first to preview this edit, or send a message directly.</string>
+
+    <string name="tool_uhd_enhance">UHD Enhance</string>
+    <string name="tool_hd_upscale">HD Upscale</string>
+    <string name="tool_bg_remove">Remove BG</string>
+    <string name="tool_bg_blur">BG Blur</string>
+    <string name="tool_face_edit">Face Edit</string>
+    <string name="tool_cinematic">Cinematic</string>
+    <string name="tool_color_fx">Color FX</string>
+    <string name="tool_restore">Restore</string>
+
+    <string name="inspector_title">Photo Preview</string>
+    <string name="inspector_original_tab">Original</string>
+    <string name="inspector_result_tab">Sample Card</string>
+    <string name="inspector_hint">Sample response mode: original photo is preserved without fake edits.</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_jonti_logo">JONTI AI logo</string>
+    <string name="cd_welcome_hero">Abstract glowing glass camera lens artwork</string>
+    <string name="cd_attach_photo">Pick photo from gallery</string>
+    <string name="cd_open_tools">Open editing tools</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_open_history">Open chat history</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_photo_preview">Uploaded photo preview</string>
+    <string name="cd_delete_chat">Delete chat session</string>
+</resources>

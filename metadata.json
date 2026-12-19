@@ -1,0 +1,6 @@
+{
+  "name": "JONTI AI",
+  "description": "Mobile AI photo editing studio with a modern dark chat interface powered by Gemini image editing for UHD enhancement, background removal, blur, face editing, filters, color effects, and restoration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
